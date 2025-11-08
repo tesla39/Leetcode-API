@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeetMetrics Api</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Check your leetcode progress</h1>
+
+    <div class="user-container">
+    <label for="username" id="user-name">Username</label>
+
+    <input type="text" placeholder="Enter your username" id="userId" required>
+    </input>
+    <input type="button" value="Search-stats" id="search"></input>
+    </div>
+
+    <div class="metrics-container">
+        
+        <div class="progress">
+            
+            <div class="progress-items">
+                <div class="easy-progress circle">
+                    <span id="easy-span">
+                    </span>
+                    Easy
+                </div>
+            </div>
+
+            <div class="progress-items">
+                    <div class="medium-progress circle">
+                    <span id="medium-span">
+                    </span>
+                    Medium
+                </div>
+            </div>
+
+            <div class="progress-items">
+                    <div class="hard-progress circle">
+                    <span id="hard-span">
+                    </span>
+                    Hard
+                </div>
+            </div>
+        </div>
+
+     <div class="stats-card">
+
+     </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
